@@ -1,1 +1,1 @@
-Welcome to the note wiki!
+http://doc.okbase.net/congcong68/archive/112508.html
